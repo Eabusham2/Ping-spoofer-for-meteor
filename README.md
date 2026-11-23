@@ -16,3 +16,9 @@ Mod for 1.21.5 minecraft fabric with meteor! report any issues and please star t
 ### roadmap
 
 not updating it until when i update my client probably. if u want an update make it urself and push a pull request, or pay me
+
+## Search keywords (ignore)
+
+`minecraft`, `minecraft-java`, `minecraft-1-21-5`, `fabric`, `fabric-mod`, `meteor-client`,
+`meteor-addon`, `ping-spoofer`, `ping-delay`, `latency`, `keepalive`, `packet-delay`,
+`packet-queue`, `client-side`, `java`, `java-21`, `gradle`, `configurable-delay`
