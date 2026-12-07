@@ -15,7 +15,15 @@ Mod for 1.21.5 minecraft fabric with meteor! report any issues and please star t
 
 ### roadmap
 
-not updating it until when i update my client probably. if u want an update make it urself and push a pull request, or pay me
+not updating it until when i update my client probably.
+
+Want an update? Create an issue on [Shama-Addon](https://github.com/Eabusham2/Shama-Addon/issues/new).
+
+Otherwise: if u want an update make it urself and push a pull request, or pay me
+
+### license
+
+GPL-3.0, see [LICENSE](LICENSE). The ping spoofer module comes from [Vector addon](https://github.com/cally72jhb/vector-addon), which is GPL-3.0, so this addon is GPL-3.0 too.
 
 ## Search keywords (ignore)
 

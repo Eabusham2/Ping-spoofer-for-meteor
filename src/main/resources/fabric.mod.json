@@ -4,6 +4,7 @@
   "version": "${version}",
   "name": "Ping Spoof",
   "description": "A Meteor Client addon that spoofs ping.",
+  "license": "GPL-3.0",
   "authors": [
     "Eabusham2"
   ],
